@@ -1,6 +1,8 @@
-# Tatiana Samokhvalova
+DSC180A-Methodology-4
 
-tsamokhvalova@ucsd.edu
+**Tatiana Samokhvalova** tsamokhvalova@ucsd.edu
+
+Section B13 (Cotality) Domain 3 -- Peter Nagy (pnagy@cotality.com), Lawrence Vulis (lvulis@cotality.com)
 
 ## 1. What is the most interesting topic covered in your domain this quarter?
 
