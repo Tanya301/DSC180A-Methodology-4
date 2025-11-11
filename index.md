@@ -1,5 +1,3 @@
-# DSC180A-Methodology-4
-
 **Tatiana Samokhvalova** tsamokhvalova@ucsd.edu
 
 Section B13 (Cotality) Domain 3 -- Peter Nagy (pnagy@cotality.com), Lawrence Vulis (lvulis@cotality.com)
